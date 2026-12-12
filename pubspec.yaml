@@ -1,0 +1,12 @@
+name: zlt_tool
+description: ZLT X28 Pro analyzer and configuration tool (Android + Windows)
+publish_to: none
+version: 0.1.0
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+flutter:
+  uses-material-design: true
